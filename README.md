@@ -69,6 +69,3 @@ To set up the project, follow these steps:
 7. changes.txt: Log of changes made to the project.
 8. temp_audio.mp3: Temporary audio file used in the project.
 9. logo_img.jpeg: Logo image for the project.
-
-# License
-This project is licensed under the MIT License.
